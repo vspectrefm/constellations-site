@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constellations: Heirs of the Firmament</title>
+<meta name="description" content="The stars grant power. Legacy is earned. Explore Constellation Academy, its four Houses, twenty-three characters and three independent story openings.">
+<meta name="theme-color" content="#080b19">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="starfield" aria-hidden="true"></canvas><div class="nebula" aria-hidden="true"></div>
+<header class="site-header" id="site-header">
+<a class="brand" href="#premise" data-goto="premise"><span class="brand-star" aria-hidden="true">✦</span><span class="brand-text">Constellations</span></a>
+<nav aria-label="Sections"><div class="tabs" role="tablist" aria-label="Site sections">
+<button class="tab" role="tab" id="tab-premise" data-tab="premise" aria-controls="panel-premise" aria-selected="true">Academy</button>
+<button class="tab" role="tab" id="tab-characters" data-tab="characters" aria-controls="panel-characters" aria-selected="false" tabindex="-1">Cast & Houses</button>
+<button class="tab" role="tab" id="tab-world" data-tab="world" aria-controls="panel-world" aria-selected="false" tabindex="-1">World</button>
+<button class="tab" role="tab" id="tab-misc" data-tab="misc" aria-controls="panel-misc" aria-selected="false" tabindex="-1">Field Guide</button>
+</div></nav></header>
+<main>
+<noscript><p class="noscript">Enable JavaScript to explore the interactive Academy archive.</p></noscript>
+<section class="panel" id="panel-premise" role="tabpanel" aria-labelledby="tab-premise">
+<div class="hero">
+<div class="hero-art" aria-hidden="true"></div>
+<div class="hero-prefects" aria-hidden="true"><div class="standard" style="--s:#bf7766"><img src="assets/portraits/LANCE_REFERENCE.webp" alt=""></div><div class="standard" style="--s:#9dbb88"><img src="assets/portraits/HANA_REFERENCE.webp" alt=""></div><div class="standard" style="--s:#689acc"><img src="assets/portraits/JULIA_REFERENCE.webp" alt=""></div><div class="standard" style="--s:#a18cc9"><img src="assets/portraits/GWEN_REFERENCE.webp" alt=""></div></div>
+<div class="hero-shade"></div><div class="orbit orbit-1" aria-hidden="true"></div><div class="orbit orbit-2" aria-hidden="true"></div>
+<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+<div class="hero-content"><p class="eyebrow">Constellation Academy • Admissions are open</p><h1 id="hero-title">Constellations<span class="h1-sub" id="hero-subtitle">Heirs of the Firmament</span></h1><p class="tagline" id="hero-tagline">The stars grant power. Legacy is earned.</p>
+<div class="hero-actions"><button class="btn" id="choose-route">Choose your story</button><button class="btn ghost" data-goto="characters">Meet the Houses</button></div></div><div class="scroll-hint" aria-hidden="true">⌄</div></div>
+<div class="divider" aria-hidden="true"><span>✦</span></div>
+<div class="premise-grid"><div class="premise-text reveal"><p class="eyebrow">The Academy</p><h2>Your place among the stars</h2><p>Across a world where modern life and celestial magic meet, the rare <em>Awakened</em> are drawn to a single internationally sanctioned institution: <em>Constellation Academy</em>.</p><p>Students of every background learn to control their powers, compete, build friendships and face the strange entities known as Nocturnes. Four elemental Houses share the campus. The twelve historic Zodiac lineages bring prestige, expectations and intrigue, but a family name is no substitute for talent.</p><p class="note">An academy roleplay about growing into your power, choosing your loyalties, and discovering the kind of person you want to become.</p></div>
+<figure class="constellation reveal"><div class="wheel" id="premise-wheel" aria-label="Twelve Zodiac signs in a celestial wheel"></div><figcaption>Twelve celebrated lineages. Countless other stars.</figcaption></figure></div>
+<div class="section-head reveal" id="routes-heading"><p class="eyebrow">Your admission letter</p><h2>Three ways to begin</h2><p class="lede">Each opening is a complete, independent story.</p></div>
+<div class="route-grid" id="routes"></div>
+<div class="divider" aria-hidden="true"><span>✦</span></div>
+<header class="section-head reveal"><p class="eyebrow">Elemental communities</p><h2>Four Houses, one Academy</h2><p class="lede">Find the people with whom you will learn, train and live.</p></header><div class="house-grid" id="houses"></div>
+<div class="nocturne reveal"><p class="eyebrow">Beyond the gates</p><h2>Something is feeding</h2><p>Nocturnes distort the lives of ordinary people, draining joy and vitality while remaining unseen. Awakened students learn why protecting those people matters, and why the right response is not always to fight first.</p><button class="btn ghost" data-goto="world">Explore the world</button></div>
+<div class="marquee reveal" aria-hidden="true"><div class="marquee-track" id="zodiac-marquee"></div></div>
+</section>
+<section class="panel" id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" hidden>
+<header class="section-head reveal"><p class="eyebrow">Student and faculty registry</p><h2>Cast & Houses</h2><p class="lede">Select a portrait to open a profile; explore their magic and field art.</p><p class="head-note">The registry shows the default roster. For an alternate opening, the story follows your chosen role.</p></header>
+<div id="roster"></div>
+</section>
+<section class="panel" id="panel-world" role="tabpanel" aria-labelledby="tab-world" hidden>
+<header class="section-head reveal"><p class="eyebrow">Campus and beyond</p><h2>The World</h2><p class="lede">A semi-modern original fantasy world where magic is woven into everyday life.</p></header>
+<div class="world-intro reveal"><div class="world-map" id="world-wheel"></div><div class="world-copy"><h3>The Celestial Wheel</h3><p>The twelve constellations mark the historic Zodiac lineages: renowned families whose significance comes from their legacy, not a monopoly on celestial power.</p><p>Other constellations grant their own extraordinary capabilities, and many of the Academy's most promising students come from outside these famous families.</p><p class="note">Select a Zodiac sign on the wheel to view its default student heir.</p></div></div>
+<div class="divider" aria-hidden="true"><span>✦</span></div><div id="locations"></div><div class="divider" aria-hidden="true"><span>✦</span></div><section id="nocturne-domains" aria-labelledby="nocturne-heading"></section>
+</section>
+<section class="panel" id="panel-misc" role="tabpanel" aria-labelledby="tab-misc" hidden>
+<header class="section-head reveal"><p class="eyebrow">A student's handbook</p><h2>Field Guide</h2><p class="lede">The people, institutions and rules of celestial magic.</p></header><div id="accordion" class="accordion"></div><h3 class="subhead reveal">Glossary</h3><dl id="glossary" class="glossary"></dl>
+</section>
+</main>
+<footer class="site-footer"><p>Constellation Academy • A celestial fantasy roleplay by Spectre FM</p><p class="small">The stars grant power. Legacy is earned.</p></footer>
+<dialog id="char-modal" class="modal" aria-labelledby="m-name"><article class="modal-card"><button class="modal-close" id="m-close" type="button" aria-label="Close profile">✕</button>
+<div class="m-portrait" id="m-portrait" role="img" aria-label="Character portrait"><span class="m-bg" aria-hidden="true"></span><span class="m-art" aria-hidden="true"></span><span class="fallback" id="m-initial"></span></div>
+<div class="m-info"><div class="m-toggle" role="group" aria-label="Character art"><button type="button" id="m-casual" aria-pressed="true">Portrait</button><button type="button" id="m-ceremonial" aria-pressed="false">In the field</button></div><p class="m-faction" id="m-faction"></p><p class="m-status" id="m-status"></p><h2 id="m-name"></h2><p class="m-title" id="m-title"></p><p class="m-constellation" id="m-constellation"></p><div class="m-power"><h4>Celestial magic</h4><p id="m-power"></p></div><div class="m-bio" id="m-bio"></div><div class="m-nav"><button class="btn ghost small" id="m-prev" type="button">← Previous</button><button class="btn ghost small" id="m-next" type="button">Next →</button></div></div>
+</article></dialog>
+<dialog id="route-modal" class="modal route-modal" aria-labelledby="route-name"><article class="route-detail"><button class="modal-close" id="route-close" type="button" aria-label="Close opening">✕</button><p id="route-badge" class="eyebrow"></p><h2 id="route-name"></h2><p id="route-copy"></p><div class="m-power"><h4>Your first message</h4><p id="route-guide"></p></div><button class="btn" id="route-done">Return to the Academy</button></article></dialog>
+<script src="content.js"></script><script src="characters.js"></script><script src="script.js"></script>
+</body></html>
