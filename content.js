@@ -1,5 +1,5 @@
 'use strict';
-const CONFIG = { title:'Constellations', subtitle:'Heirs of the Firmament', academy:'Constellation Academy', tagline:'The stars grant power. Legacy is earned.' };
+const CONFIG = { title:'Constellations', subtitle:'Academy of the Twelve', academy:'Constellation Academy', tagline:'The stars grant power. Legacy is earned.' };
 const FACTIONS = [
  {id:'cinder-crown',key:'fire',name:'Cinder Crown',element:'Fire',color:'#db806d',symbol:'♌',prefect:'Lance Goldmane',mentor:'Miriam Holloway',tagline:'Courage, ambition and the discipline to guide a flame.'},
  {id:'foundation',key:'earth',name:'The Foundation',element:'Earth',color:'#a5c997',symbol:'♉',prefect:'Hana Sheafield',mentor:'Matthias Tidehorn',tagline:'Strength, ingenuity and the resolve to hold fast.'},

@@ -228,7 +228,7 @@ window.addEventListener('scroll', () => {
 
 /* Boot the Academy archive */
 document.title=CONFIG.title+': '+CONFIG.subtitle;
-$('#hero-title').firstChild.textContent=CONFIG.title;$('#hero-subtitle').textContent=CONFIG.subtitle;$('#hero-tagline').textContent=CONFIG.tagline;
+$('#hero-title').firstChild.textContent=CONFIG.title;const [subtitleLead,...subtitleRest]=CONFIG.subtitle.split(' '); $('#hero-subtitle').replaceChildren(Object.assign(document.createElement('span'),{className:'subtitle-lead',textContent:subtitleLead}),document.createTextNode(' '),Object.assign(document.createElement('span'),{className:'subtitle-rest',textContent:subtitleRest.join(' ')}));$('#hero-tagline').textContent=CONFIG.tagline;
 renderRoutes();renderHouses();renderCharacters();renderLocations();renderNocturne();renderMisc();wheel($('#premise-wheel'),false);wheel($('#world-wheel'),true);
 $('#zodiac-marquee').innerHTML=[...ZODIAC,...ZODIAC].map(z=>`<span>${z}</span>`).join('');
 initReveal();showTab(location.hash.slice(1));
