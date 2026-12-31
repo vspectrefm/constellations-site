@@ -4,7 +4,7 @@ const $$=(sel,root=document)=>Array.from(root.querySelectorAll(sel));
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const portrait=c=>`assets/portraits/${c.id}_REFERENCE.webp`;
 const field=c=>`assets/field/${c.id}_COMBAT.webp`;
-const fieldMissing=new Set(['PRIYA']);
+const fieldMissing=new Set();
 const factionOf=id=>FACTIONS.find(f=>f.key===id);
 const ORDERED=FACTIONS.flatMap(f=>CHARACTERS.filter(c=>c.group===f.key));
 const ZODIAC=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];

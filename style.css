@@ -617,3 +617,9 @@ button.wheel-sign:hover{background:var(--gold);color:#121b2a;box-shadow:0 0 20px
 .modal-card:has(.field-view) {grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .m-portrait.field-view {aspect-ratio:16/9;align-self:stretch;max-height:none;min-height:320px}
 @media(max-width:860px){.modal-card,.modal-card:has(.field-view){grid-template-columns:minmax(0,1fr)}.m-portrait{aspect-ratio:2/3;max-height:57vh}.m-portrait.field-view{min-height:0;max-height:41vh}.m-info{padding:1.2rem 1.1rem 1.6rem;justify-content:flex-start}}
+.campus-panorama{margin:1.5rem 0 2rem;position:relative;overflow:hidden;border:1px solid var(--gold);border-radius:8px;box-shadow:0 8px 40px #0005;background:#111b2f}
+.campus-panorama>img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.campus-panorama figcaption{position:absolute;bottom:0;left:0;right:0;padding:2.8rem 1.7rem 1rem;background:linear-gradient(transparent,#080b19e0 45%);text-align:left;color:var(--ink)}
+.campus-panorama h3{font-size:clamp(1.25rem,3.5vw,2.3rem);color:var(--gold);margin:0.2rem 0}
+.campus-panorama figcaption p{margin:0;max-width:700px}
+@media(max-width:550px){.campus-panorama figcaption{position:static;background:#111b2f;padding:1rem}.campus-panorama .eyebrow{font-size:.62rem}}

@@ -15,11 +15,4 @@ All art is local WebP; Google Fonts are optional (system serif fallbacks).
 The site's public registry depicts the default story; individual route
 instructions are independent and do not expose private plot details.
 
-22/23 field assets currently included. Priya's Field button is hidden until
-that combat module is finished. To enable it, save PRIYA_COMBAT.webp under
-assets/field/ and remove 'PRIYA' from the fieldMissing Set near the top of
-script.js. The hero uses the four approved prefect portraits and can be
-replaced with a new panoramic illustration later if desired.
-
-Existing site sources are preserved separately; this is a drop-in complete
-replacement package, not a change to any already-published site.
+All 23 field assets included. Five original location illustrations replace the previous character-module stand-ins: campus panorama, admissions, classroom, courtyard and practice grounds. The hero uses the four approved prefect portraits. Existing site sources are preserved separately; this is a drop-in complete replacement package.
